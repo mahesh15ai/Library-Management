@@ -1,0 +1,94 @@
+/* Form Page Styling */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form Container */
+
+.form-container{
+    width: 450px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+
+.form-container h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+/* Labels */
+
+form label{
+    display: block;
+    margin-bottom: 15px;
+    color: #334155;
+    font-weight: bold;
+}
+
+/* Inputs */
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 16px;
+}
+
+/* Textarea */
+
+form textarea{
+    resize: none;
+    height: 100px;
+}
+
+/* Focus Effect */
+
+form input:focus,
+form textarea:focus{
+    border-color: #4f46e5;
+    box-shadow: 0px 0px 5px rgba(79,70,229,0.5);
+}
+
+/* Button */
+
+button{
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #4f46e5;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover */
+
+button:hover{
+    background-color: #3730a3;
+}

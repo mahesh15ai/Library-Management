@@ -1,0 +1,90 @@
+/* Home Page Styling */
+
+.home{
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+/* Content Box */
+
+.home-content{
+    text-align: center;
+    color: white;
+
+    width: 700px;
+    padding: 40px;
+}
+
+/* Heading */
+
+.home-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+
+.home-content p{
+    font-size: 22px;
+    line-height: 35px;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.home-btns{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Links */
+
+.home-btns a{
+    text-decoration: none;
+
+    background-color: white;
+    color: #4f46e5;
+
+    padding: 14px 28px;
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+
+.home-btns a:hover{
+    background-color: #e0e7ff;
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .home-content{
+        width: 90%;
+    }
+
+    .home-content h1{
+        font-size: 40px;
+    }
+
+    .home-content p{
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .home-btns{
+        flex-direction: column;
+    }
+}   

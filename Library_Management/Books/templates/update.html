@@ -1,0 +1,55 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/update.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="update-container">
+
+    <h1>Update Book 📚</h1>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <label>
+            Book Name
+            <input type="text" name="name" value="{{ data.name }}">
+        </label>
+
+        <label>
+            Author Name
+            <input type="text" name="author" value="{{ data.author }}">
+        </label>
+
+        <label>
+            Publish Date
+            <input type="date" name="date" value="{{ data.date|date:'Y-m-d' }}">
+        </label>
+
+        <label>
+            Description
+            <textarea name="desc">{{ data.desc }}</textarea>
+        </label>
+
+        <label>
+            Price
+            <input type="number" name="price" value="{{ data.price }}">
+        </label>
+
+        <div class="btns">
+
+            <button type="submit">Update</button>
+
+            <button type="reset" class="reset-btn">Reset</button>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

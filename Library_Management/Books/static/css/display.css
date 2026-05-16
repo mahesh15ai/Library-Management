@@ -1,0 +1,136 @@
+/* Google Font Style */
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Heading */
+.heading{
+    text-align: center;
+    font-size: 42px;
+    color: #222;
+    margin: 35px 0;
+    letter-spacing: 1px;
+}
+
+/* Container */
+.book-container{
+    width: 92%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+/* Card Design */
+.book-card{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Effect */
+.book-card:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Top Border */
+.book-card::before{
+    content: "";
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Book Name */
+.book-card h2{
+    color: #0d6efd;
+    margin-bottom: 18px;
+    font-size: 28px;
+}
+
+/* Paragraph Styling */
+.book-card p{
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+/* Buttons */
+.btns{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Common Button Style */
+.btns a{
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Edit Button */
+.edit-btn{
+    background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+.edit-btn:hover{
+    transform: translateY(-2px);
+}
+
+/* Delete Button */
+.delete-btn{
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+}
+
+.delete-btn:hover{
+    transform: translateY(-2px);
+}
+
+/* Add Book Section */
+.add-student{
+    text-align: center;
+    margin: 50px 0;
+}
+
+/* Add Text */
+.add-student h3{
+    color: #222;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Add Button */
+.add-btn{
+    text-decoration: none;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    padding: 14px 35px;
+    border-radius: 35px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.4s;
+    display: inline-block;
+}
+
+/* Hover Effect */
+.add-btn:hover{
+    transform: scale(1.05);
+}

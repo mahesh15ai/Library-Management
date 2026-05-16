@@ -1,0 +1,46 @@
+{% extends 'main.html' %}
+{% load static %}
+ {% block css %}
+ <link rel="stylesheet" href="{% static 'css/create.css' %}">
+{% endblock %}
+{% block content %}
+
+<div class="form-container">
+
+    <h2>Add New Book</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>
+            Book Name
+            <input type="text" name="name" placeholder="Enter book name">
+        </label>
+
+        <label>
+            Author Name
+            <input type="text" name="author" placeholder="Enter author name">
+        </label>
+
+        <label>
+            Publish Date
+            <input type="date" name="date">
+        </label>
+
+        <label>
+            Description
+            <textarea name="desc" placeholder="Enter description"></textarea>
+        </label>
+
+        <label>
+            Price
+            <input type="number" name="price" placeholder="Enter price">
+        </label>
+
+        <button type="submit">Add Book</button>
+
+    </form>
+
+</div>
+
+{% endblock %}

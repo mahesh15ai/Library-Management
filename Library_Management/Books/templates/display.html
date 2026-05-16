@@ -1,0 +1,48 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/display.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<h1 class="heading">Library Books 📚</h1>
+
+<div class="book-container">
+
+    {% for i in data %}
+
+    <div class="book-card">
+
+        <h2>{{ i.name }}</h2>
+
+        <p><strong>Author :</strong> {{ i.author }}</p>
+
+        <p><strong>Published Date :</strong> {{ i.date }}</p>
+
+        <p><strong>Description :</strong> {{ i.desc }}</p>
+
+        <p><strong>Price :</strong> ₹{{ i.price }}</p>
+
+        <div class="btns">
+
+            <a href="{% url 'update' i.id %}" class="edit-btn">Edit</a>
+            <a href="{% url 'delete' i.id %}" class="delete-btn">Delete</a>
+
+        </div>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+
+
+<div class="add-student">
+    <h3>Do you want to add another Book Details ?</h3>
+    <a href="{% url 'create' %}" class="add-btn">Add Books</a>
+</div>
+
+{% endblock %}

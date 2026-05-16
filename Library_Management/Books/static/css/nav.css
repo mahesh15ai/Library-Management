@@ -1,0 +1,87 @@
+/* Glassmorphism Navbar Design */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+nav{
+    width: 90%;
+    margin: 20px auto;
+    padding: 18px 40px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+
+.logo h1{
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Links */
+
+.links{
+    display: flex;
+    gap: 20px;
+}
+
+.links a{
+    text-decoration: none;
+    color: white;
+
+    padding: 10px 18px;
+    border-radius: 8px;
+
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.links a:hover{
+    background-color: rgba(255,255,255,0.2);
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .links{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo h1{
+        font-size: 28px;
+    }
+}

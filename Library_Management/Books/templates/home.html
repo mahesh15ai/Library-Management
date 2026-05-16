@@ -1,0 +1,28 @@
+{% extends 'main.html' %}
+{% load static %}
+ {% block css %}
+ <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+{% block content %}
+
+<section class="home">
+
+    <div class="home-content">
+
+        <h1>Welcome To Library HuB 📚</h1>
+
+        <p>
+            Discover thousands of books, manage your library easily,
+            and explore knowledge with our modern Library Management System.
+        </p>
+
+        <div class="home-btns">
+            <a href="{% url 'display' %}">View Books</a>
+            <a href="{% url 'create' %}">Add Books</a>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Delete Box */
+
+.delete-box{
+    width: 500px;
+
+    margin: 100px auto;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+
+.delete-box h1{
+    color: #ef4444;
+    margin-bottom: 25px;
+}
+
+/* Paragraph */
+
+.delete-box p{
+    font-size: 22px;
+    color: #334155;
+
+    line-height: 35px;
+}
+
+/* Book Name */
+
+.delete-box span{
+    color: #4f46e5;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.btns{
+    margin-top: 30px;
+
+    display: flex;
+    gap: 15px;
+}
+
+/* Common Button */
+
+.btns button,
+.btns a{
+    flex: 1;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Delete */
+
+.btns button{
+    background-color: #ef4444;
+    color: white;
+}
+
+.btns button:hover{
+    background-color: #b91c1c;
+}
+
+/* Cancel */
+
+.btns a{
+    background-color: #4f46e5;
+    color: white;
+}
+
+.btns a:hover{
+    background-color: #3730a3;
+}

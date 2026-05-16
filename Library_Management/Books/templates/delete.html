@@ -1,0 +1,35 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/delete.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="delete-box">
+
+    <h1>Delete Book </h1>
+
+    <p>
+        Do you really want to delete the data of
+        <span>{{ data.name }}</span> ?
+    </p>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <div class="btns">
+
+            <button type="submit">Yes Delete</button>
+
+            <a href="{% url 'display' %}">Keep As It Is</a>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}
